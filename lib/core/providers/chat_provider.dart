@@ -4,7 +4,7 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
-import 'package:flutter_gemini/constants.dart';
+import 'package:flutter_gemini/core/utility/constants.dart';
 import 'package:flutter_gemini/core/hive/boxes.dart';
 import 'package:flutter_gemini/core/hive/chat_history.dart';
 import 'package:flutter_gemini/core/hive/settings.dart';

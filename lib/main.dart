@@ -3,6 +3,7 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:flutter_gemini/core/providers/chat_provider.dart';
 import 'package:flutter_gemini/core/providers/settings_provider.dart';
 import 'package:flutter_gemini/core/themes/my_theme.dart';
+import 'package:flutter_gemini/feature/home/home_screen.dart';
 
 import 'package:provider/provider.dart';
 

@@ -1,4 +1,4 @@
-import 'package:flutter_gemini/constants.dart';
+import 'package:flutter_gemini/core/utility/constants.dart';
 import 'package:flutter_gemini/core/hive/chat_history.dart';
 import 'package:flutter_gemini/core/hive/settings.dart';
 import 'package:flutter_gemini/core/hive/user_model.dart';
