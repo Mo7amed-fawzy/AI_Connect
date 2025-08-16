@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_gemini/core/providers/chat_provider.dart';
+import 'package:flutter_gemini/feature/chat/chat_history_screen.dart';
+import 'package:flutter_gemini/feature/chat/chat_screen.dart';
 import 'package:flutter_gemini/feature/profile/profile_screen.dart';
 
 import 'package:provider/provider.dart';
